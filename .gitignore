@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+server/.env
+server/*.db
+server/*.db-shm
+server/*.db-wal
+server/uploads/*
+!server/uploads/.gitkeep
