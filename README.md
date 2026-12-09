@@ -53,3 +53,13 @@ npm run reset:demo
 ```
 
 > **Note:** `seed:demo` only submits the initial demo input reports through `POST /api/reports`. All attribute extraction, matching, ownership verification, and handover recovery plans are produced live by the real Gemini-backed agents.
+
+## Deployment (Render + Vercel)
+
+1. **Backend on Render:**
+   - Create a new Web Service from this repo (or use `render.yaml` with Root Directory `server`).
+   - Build Command: `npm install` | Start Command: `npm start` | Health Check: `/api/health`.
+   - Set environment variables: `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-3.5-flash-lite`, and `CLIENT_ORIGIN=https://your-app.vercel.app`.
+2. **Frontend on Vercel:**
+   - Import this repo in Vercel with Root Directory `client` (Framework Preset: `Vite`).
+   - Update `client/vercel.json` with your actual Render backend URL so `/api/*` and `/uploads/*` proxy to Render.
