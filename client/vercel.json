@@ -2,11 +2,11 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://lost-found-detective-server.onrender.com/api/$1"
+      "destination": "https://lost-found-9ij6.onrender.com/api/$1"
     },
     {
       "source": "/uploads/(.*)",
-      "destination": "https://lost-found-detective-server.onrender.com/uploads/$1"
+      "destination": "https://lost-found-9ij6.onrender.com/uploads/$1"
     }
   ]
 }
